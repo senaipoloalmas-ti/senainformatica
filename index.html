@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>senainformatica - Mouses, Teclados e Monitores</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: #004c99;
+      color: #fff;
+      padding: 16px 24px;
+    }
+
+    header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 24px auto;
+      padding: 0 16px 32px;
+    }
+
+    .hero {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+
+    .hero h1 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+      color: #004c99;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+
+    .hero .tagline {
+      font-weight: bold;
+      color: #ff9800;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      text-decoration: none;
+      background: #004c99;
+      color: #fff;
+      border-radius: 4px;
+      font-size: 0.95rem;
+    }
+
+    .produtos-section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      color: #004c99;
+    }
+
+    .grid-produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+    }
+
+    .preco {
+      font-weight: bold;
+      color: #009688;
+      margin-top: 4px;
+    }
+
+    footer {
+      background: #004c99;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+      font-size: 0.8rem;
+    }
+
+    footer a {
+      color: #ffeb3b;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">senainformatica</div>
+    <p>Sua loja de informática: mouses, teclados e monitores.</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Bem-vindo à senainformatica</h1>
+      <p class="tagline">Aqui você encontra mouses, teclados e monitores com ótimo custo-benefício.</p>
+      <p>
+        Trabalhamos com produtos de informática pensados para o dia a dia de estudos, trabalho
+        e lazer. Confira nossas categorias principais abaixo.
+      </p>
+      <a href="#produtos" class="btn">Ver produtos</a>
+    </section>
+
+    <section id="produtos" class="produtos-section">
+      <h2>Nossos produtos</h2>
+
+      <div class="grid-produtos">
+        <!-- MOUSES -->
+        <article class="card">
+          <h3>Mouses</h3>
+          <p>Mouses ópticos e sem fio, ideais para escritório, games e uso geral.</p>
+          <p>Modelos ergonômicos, com boa precisão e design confortável.</p>
+          <p class="preco">A partir de R$ 39,90</p>
+        </article>
+
+        <!-- TECLADOS -->
+        <article class="card">
+          <h3>Teclados</h3>
+          <p>Teclados ABNT2 com ç, teclados multimídia e opções compactas.</p>
+          <p>Perfeitos para digitação, aulas de informática e uso profissional.</p>
+          <p class="preco">A partir de R$ 59,90</p>
+        </article>
+
+        <!-- MONITORES -->
+        <article class="card">
+          <h3>Monitores</h3>
+          <p>Monitores LED com tamanhos variados para estudo, trabalho e entretenimento.</p>
+          <p>Imagens nítidas, conforto visual e conexão HDMI/VGA.</p>
+          <p class="preco">A partir de R$ 599,90</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>senainformatica – Loja fictícia para fins de estudo.</p>
+    <p>
+      Quando o site estiver publicado, o link da empresa poderá ser, por exemplo:
+      <strong>https://www.senainformatica.com</strong> (endereço ilustrativo).
+    </p>
+  </footer>
+</body>
+</html>
